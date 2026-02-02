@@ -1,0 +1,64 @@
+[gd_scene load_steps=2 format=3 uid="uid://d1tqweaw7g8po"]
+
+[ext_resource type="Texture2D" uid="uid://dvud3cgka24ly" path="res://icon.svg" id="1_pqcdb"]
+
+[node name="LittleOneDisplay" type="PanelContainer"]
+
+[node name="Stats" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Name" type="HBoxContainer" parent="Stats"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="NameLable" type="Label" parent="Stats/Name"]
+layout_mode = 2
+text = "Name"
+
+[node name="TextureRect" type="TextureRect" parent="Stats/Name"]
+layout_mode = 2
+texture = ExtResource("1_pqcdb")
+
+[node name="Health" type="HBoxContainer" parent="Stats"]
+layout_mode = 2
+
+[node name="HealthLable" type="Label" parent="Stats/Health"]
+layout_mode = 2
+text = "Health      "
+
+[node name="ProgressBar" type="ProgressBar" parent="Stats/Health"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Hunger" type="HBoxContainer" parent="Stats"]
+layout_mode = 2
+
+[node name="HungerLable" type="Label" parent="Stats/Hunger"]
+layout_mode = 2
+text = "Hunger     "
+
+[node name="ProgressBar" type="ProgressBar" parent="Stats/Hunger"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Happiness" type="HBoxContainer" parent="Stats"]
+layout_mode = 2
+
+[node name="HappinessLable" type="Label" parent="Stats/Happiness"]
+layout_mode = 2
+text = "Happiness"
+
+[node name="ProgressBar" type="ProgressBar" parent="Stats/Happiness"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Resonance" type="HBoxContainer" parent="Stats"]
+layout_mode = 2
+
+[node name="ResonanceLable" type="Label" parent="Stats/Resonance"]
+layout_mode = 2
+text = "Resonance"
+
+[node name="ProgressBar" type="ProgressBar" parent="Stats/Resonance"]
+layout_mode = 2
+size_flags_horizontal = 3

@@ -1,0 +1,49 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8wxs03sonpil"]
+
+[ext_resource type="PackedScene" uid="uid://d1tqweaw7g8po" path="res://Scenes/little_one_display.tscn" id="1_1amj3"]
+
+[node name="MainDisplay" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2690745, 0.21836206, 0.37248194, 1)
+
+[node name="HomePage" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuBar" type="MenuBar" parent="HomePage"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 0.1
+
+[node name="Enclosure" type="PopupMenu" parent="HomePage/MenuBar"]
+oversampling_override = 1.0
+
+[node name="Options" type="PopupMenu" parent="HomePage/MenuBar"]
+oversampling_override = 1.0
+
+[node name="OutputDisplay" type="PanelContainer" parent="HomePage"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="EnclosureDisplay" type="VBoxContainer" parent="HomePage/OutputDisplay"]
+layout_mode = 2
+
+[node name="LittleOneDisplay" parent="HomePage/OutputDisplay/EnclosureDisplay" instance=ExtResource("1_1amj3")]
+layout_mode = 2
